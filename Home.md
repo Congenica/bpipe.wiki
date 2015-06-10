@@ -6,5 +6,18 @@ then run
 
  ```./gradlew dist```
 
+to add the upstream bpipe repository:
+
+```
+git remote add upstream https://github.com/ssadedin/bpipe.git
+```
+
+To pull the latest changes
+```
+git fetch upstream
+git merge upstream/master
+```
+
 Also see:
 https://help.github.com/articles/configuring-a-remote-for-a-fork/
+https://help.github.com/articles/syncing-a-fork/
